@@ -10,6 +10,7 @@ Listed in the order I'm working through them.
 
 | Week | Topic | Solved | Planned |
 | --- | --- | --- | --- |
+| 1 | [Big O notes and exercises](big_o) | – | – |
 | 1 | [Arrays and strings](ch01_arrays_and_strings) | 0 | 9 |
 | 2 | [Linked lists](ch02_linked_lists) | 0 | 8 |
 | 2 | [Stacks and queues](ch03_stacks_and_queues) | 0 | 6 |
