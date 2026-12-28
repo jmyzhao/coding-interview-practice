@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Copyrighted books stay out of the repo
+*.pdf
+*.epub

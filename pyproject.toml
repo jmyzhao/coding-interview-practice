@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+# Each problem file holds its solution and its tests, so pytest collects q*.py.
+python_files = ["q*.py", "template.py"]
+# Lets two chapters use the same file name.
+addopts = "--import-mode=importlib"
